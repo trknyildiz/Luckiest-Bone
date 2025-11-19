@@ -1,0 +1,7 @@
+﻿KEY,TR (Türkçe),EN (İngilizce),FR (Fransızca)
+COIN_TEXT,Altın: {0} ,Gold: {0} ,Pieces: {0} 
+SHOP_COST,Maliyet: {0} Altın,Cost: {0} Gold,Coût: {0} Pièces
+TITLE_SCREEN,Başlık Ekranı,Title Screen,Écran Titre
+MOVE_INSTRUCTION,Hareket Etmek İçin WASD Kullanın.,Use WASD to Move.,Utilisez WASD pour Bouger.
+INSUFFICIENT_COIN,Yeterli Altın Yok!,Not Enough Gold!,Pièces Insuffisantes!
+Clicker_TEXT,Clicker: {0} ,,
